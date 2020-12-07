@@ -31,6 +31,28 @@
 # C
 |Game |Speed |BAT file|
 |---|---|---|
+|Castle Wolfestine |Playable, Good Speed |
+|Cosmo's Cosmic Adventure |Playable, Good Speed |
+|Castle Adventure |Playable, Good Speed |
+|Clockwiser |Playable, Good Speed |
+|Captain Comic |Playable, Good Speed |
+|Captain Comic 2 |Playable, Good Speed |
+|Captain Dynamo |Playable, Good Speed |
+|Castlevania |Playable, Good Speed |
+|Cool Spot |Playable, Good Speed |
+|Carmageddon 1 |Playable, Very Slow |
+|Commander Keen 2 |Playable, Good Speed |
+|Commander Keen 3 |Playable, Good Speed |
+|Commander Keen 4 |Playable, Good Speed |
+|Commander Keen 5 |Playable, Good Speed |
+|Commander Keen Dreams |Playable, Good Speed |
+|Commander Keen 4 |Playable, Good Speed |
+|Commander Keen Dreams |Playable, Good Speed |
+|CDMan |Playable, Good Speed |
+|Classic Cocentration |Playable, Good Speed |
+|Crazy Cars 2 |Playable, Good Speed |
+|Civilization 1 |Playable, Good Speed |
+|Castle of Doctor Brain |Playable, Good Speed |
 
 # D
 |Game |Speed |BAT file|
