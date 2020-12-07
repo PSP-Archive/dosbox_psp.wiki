@@ -134,6 +134,10 @@
 # M
 |Game |Speed |BAT file|
 |---|---|---|
+|Miner 2049er |Playable, Good Speed |
+|Montezumer's Revenge |Playable, Good Speed |
+|Manhunter 1 |Playable, Good Speed |
+|Manhunter 2 |Playable, Good Speed |
 
 # N
 |Game |Speed |BAT file|
@@ -146,34 +150,93 @@
 # P
 |Game |Speed |BAT file|
 |---|---|---|
+|Prince of Persia |Playable, Good Speed |
+|Prince of Persia 2 |Playable, Good Speed |
+|Police Quest |Playable, Good Speed |
+|Police Quest 2 |Playable, Good Speed |
+|Police Quest 4 |Playable, Good Speed |
+|Prince of the Yolkfolk, Dizzy |Playable, Good Speed |
+|Para Trooper |Playable, Good Speed |
+|PC-Man |Playable, Good Speed |
+|Pirates of the Barbary Coast |Playable, Good Speed |
+|Popcorn |Playable, Good Speed |
+|Peppers Adventures in Time |Playable, Good Speed |
 
 # Q
 |Game |Speed |BAT file|
 |---|---|---|
+|Quest for Glory VGA |Playable, Good Speed |
+|Quest for Glory |Playable, Good Speed |
+|Quest for Glory 2 |Playable, Good Speed |
 
 # R
 |Game |Speed |BAT file|
 |---|---|---|
+|Rambo 3 |Does not run |
+|Rad Warriors |Playable, Good Speed |
+|Robot Odyssey |Playable, Good Speed |
+|Rouge |Playable, Good Speed |
 
 # S
 |Game |Speed |BAT file|
 |---|---|---|
+|Sim City 2000 |Playable, Moderate Speed |
+|Star Command Revolution |Playable, Very Slow |
+|Star Control 1 |Playable, Good Speed |
+|Star Control 3 |Playable, Good Speed |
+|Shadow Gate |Playable, Good Speed |
+|Shogun |Playable, Good Speed |
+|Snipes |Playable, Good Speed |
+|Sokoban |Playable, Good Speed |
+|Sopwith |Playable, Good Speed |
+|Space Invaders |Playable, Good Speed |
+|Star Gilder |Playable, Good Speed |
+|Starlord |Playable, Good Speed |
+|Summer Games |Playable, Good Speed |
+|Space Quest VGA |Playable, Good Speed |
+|Space Quest |Playable, Good Speed |
+|Space Quest 2 |Playable, Good Speed |
+|Space Quest 3 |Playable, Good Speed |
+|Space Quest 4 |Playable, Good Speed |
+|Space Quest 5 |Playable, Good Speed |
+|Sid and Al's Incredible Toons |Playable, Good Speed
 
 # T
 |Game |Speed |BAT file|
 |---|---|---|
+|The Lion King |Playable, Moderate Speed |
+|The Chaos Engine |Playable, Good Speed |
+|Star Control 1 |Playable, Good Speed |
+|Theme Hospital |Playable, Moderate Speed |
+|Shadow Gate |Playable, Good Speed |
+|Tapper |Playable, Good Speed |
+|Tetris |Playable, Good Speed |
+|Tintin, On The Moon |Playable, Good Speed |
+|Turbo Cup |Playable, Good Speed |
+|The Incredible Machine |Playable, Moderate Speed |
 
 # U
 |Game |Speed |BAT file|
 |---|---|---|
+|Ultima |Playable, Good Speed |
+|Ultima 2 |Playable, Good Speed |
+|Ultima 3 |Playable, Good Speed |
+|Ultima 4 |Playable, Good Speed |
+|Ultima 5 |Playable, Good Speed |
 
 # V
 |Game |Speed |BAT file|
 |---|---|---|
+|Vikings: Field of Conquest |Playable, Good Speed |
 
 # W
 |Game |Speed |BAT file|
 |---|---|---|
+|Willy Beamish, The Adventures of |Playable, Good Speed |
+|Where in the World is Carmen Sandiego |Playable, Good Speed |
+|Willy Worm |Playable, Good Speed |
+|Winter Games |Playable, Good Speed |
+|Ween The Prophecy |Playable, Good Speed |
 
 # x
 |Game |Speed |BAT file|
@@ -186,3 +249,4 @@
 # Z
 |Game |Speed |BAT file|
 |---|---|---|
+|Zaxxons |Playable, Good Speed |
