@@ -1,15 +1,15 @@
 # A
 |Game |Speed |BAT file|
 |---|---|---|
-|Alone in the Dark 1 |Playable, Moderate Speed | [[Link]] |
-|Alone in the Dark 2 |Playable, Moderate Speed | [[Link]] |
-|Alone in the Dark 3 |Playable, Moderate Speed | [[Link]] |
-|Alien Carnage |Playable, Moderate Speed | [[Link]] |
-|Alien Rampage |Playable, Moderate Speed | [[Link]] |
-|Aladdin |Playable, Moderate Speed | [[Link]] |
-|Arkanoid |Playable, Good Speed | |
-|Amazing Spiderman |Playable, Good Speed | [[Link]] |
-|Alley Cat |Playable, Good Speed | [[Link]] |
+|Alone in the Dark 1 |Playable, Moderate Speed |Here|
+|Alone in the Dark 2 |Playable, Moderate Speed |Here|
+|Alone in the Dark 3 |Playable, Moderate Speed |Here|
+|Alien Carnage |Playable, Moderate Speed |Here|
+|Alien Rampage |Playable, Moderate Speed |Here|
+|Aladdin |Playable, Moderate Speed |Here|
+|Arkanoid |Playable, Good Speed ||
+|Amazing Spiderman |Playable, Good Speed |Here|
+|Alley Cat |Playable, Good Speed |Here|
 
 # B
 |Game |Speed |BAT file|
@@ -57,26 +57,53 @@
 # D
 |Game |Speed |BAT file|
 |---|---|---|
+|Duke Nukem 1 |Playable, Good Speed |
+|Duke Nukem 2 |Playable, Good Speed |
+|Duke Nukem 3 |Playable, Good Speed |
+|Dreamweb |Audio Plays, No Video |
+|Dizzy, Prince of the Yolkfolk |Playable, Good Speed |
+|Dangerous Dave in the Haunted Mansion |Playable, Good Speed |
+|Dangerous Dave, Risky Rescue |Playable, Good Speed |
+|Disk World |Playable, Moderate Speed |
+|Dangerous Dave |Playable, Good Speed |
+|Dune |Playable, Good Speed |
+|Dedake |Playable, Good Speed |
+|Dig Dug |Playable, Good Speed |
 
 # E
 |Game |Speed |BAT file|
 |---|---|---|
+|Epic Pinball |Playable, Good Speed |
+|Epic Pinball Pack 2 |Playable, Good Speed |
+|Eco Quest |Playable, Good Speed |
+|Eco Quest 2 |Playable, Good Speed |
 
 # F
 |Game |Speed |BAT file|
 |---|---|---|
+|Freddy Pharkas, Frontier Pharmacist |Playable, Good Speed |
+|Fantastic World of Dizzy |Playable, Good Speed |
+|Frogger 1 |Playable, Good Speed |
+|Frogger 2 |Playable, Good Speed |
 
 # G
 |Game |Speed |BAT file|
 |---|---|---|
+|Galaxians |Playable, Good Speed |
+|Gertrudes Secrets |Playable, Good Speed |
+|Gabriel Knight |Playable, Moderate Speed |
 
 # H
 |Game |Speed |BAT file|
 |---|---|---|
+|Hugho: House of Horror |Playable, Good Speed |
+|Hugo 2: Whodunnit |Playable, Good Speed |
+|Hugo 3: Jungle Of Doom |Playable, Moderate Speed |
 
 # I
 |Game |Speed |BAT file|
 |---|---|---|
+|Isle of the Dead |Does not run |
 
 # J
 |Game |Speed |BAT file|
@@ -85,10 +112,24 @@
 # K
 |Game |Speed |BAT file|
 |---|---|---|
+|King's Quest 1 |Playable, Good Speed |
+|King's Quest 2 |Playable, Good Speed |
+|King's Quest 3 |Playable, Good Speed |
+|King's Quest 5 |Audio Plays, No Video |
+|King's Quest 6 |Playable, Good Speed |
 
 # L
 |Game |Speed |BAT file|
 |---|---|---|
+|Lemmings |Playable, Good Speed |
+|Lamborghini Americam Challenge |Playable, Good Speed |
+|Land of Lore, The Throne of Chaos |Playable, Good Speed |
+|Livingstone, I Presume |Playable, Good Speed |
+|Lode Runner |Playable, Good Speed |
+|Leisure Suit Larry 1 VGA |Playable, Good Speed |
+|Leisure Suit Larry 5 |Playable, Good Speed |
+|Leisure Suit Larry 6 |Playable, Good Speed |
+|Laura Bow - The Dagger of Anon Ra |Playable, Good Speed |
 
 # M
 |Game |Speed |BAT file|
