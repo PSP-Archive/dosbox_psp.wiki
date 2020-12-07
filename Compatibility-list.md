@@ -12,51 +12,114 @@
 |Alley Cat |Playable, Good Speed | [[Link]] |
 
 # B
+|Game |Speed |BAT file|
+|---|---|---|
+|Blues Brothers: Jukebox Adventure |Playable, Good Speed |
+|Bio Menace |Playable, Good Speed |Here
+|Bubble Dizzy |Playable, Good Speed |
+|Bart's House of Weirdness |Playable, Good Speed |Here
+|Blades of Steel |Playable, Good Speed |
+|Brutal Sports Football |Playable, Good Speed |
+|Brutal Paws of Fury |Playable, Moderate Speed |
+|Bubble Bobble |Playable, Good Speed |
+|Blood |Freezes at start |
+|Back to the Forest |Playable, Good Speed |Here
+|Bouncing babies |Playable, Good Speed |Here
+|Black Cauldron, The |Playable, Good Speed |Here
+|Betrayal at Krondor |Playable, Good Speed |
 
 # C
+|Game |Speed |BAT file|
+|---|---|---|
 
 # D
+|Game |Speed |BAT file|
+|---|---|---|
 
 # E
+|Game |Speed |BAT file|
+|---|---|---|
 
 # F
+|Game |Speed |BAT file|
+|---|---|---|
 
 # G
+|Game |Speed |BAT file|
+|---|---|---|
 
 # H
+|Game |Speed |BAT file|
+|---|---|---|
 
 # I
+|Game |Speed |BAT file|
+|---|---|---|
 
 # J
+|Game |Speed |BAT file|
+|---|---|---|
 
 # K
+|Game |Speed |BAT file|
+|---|---|---|
 
 # L
+|Game |Speed |BAT file|
+|---|---|---|
 
 # M
+|Game |Speed |BAT file|
+|---|---|---|
 
 # N
+|Game |Speed |BAT file|
+|---|---|---|
 
 # O
+|Game |Speed |BAT file|
+|---|---|---|
 
 # P
+|Game |Speed |BAT file|
+|---|---|---|
 
 # Q
+|Game |Speed |BAT file|
+|---|---|---|
 
 # R
+|Game |Speed |BAT file|
+|---|---|---|
 
 # S
+|Game |Speed |BAT file|
+|---|---|---|
 
 # T
+|Game |Speed |BAT file|
+|---|---|---|
 
 # U
+|Game |Speed |BAT file|
+|---|---|---|
 
 # V
+|Game |Speed |BAT file|
+|---|---|---|
 
 # W
+|Game |Speed |BAT file|
+|---|---|---|
 
 # x
+|Game |Speed |BAT file|
+|---|---|---|
 
 # Y
+|Game |Speed |BAT file|
+|---|---|---|
 
 # Z
+|Game |Speed |BAT file|
+|---|---|---|
