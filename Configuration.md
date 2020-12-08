@@ -1,4 +1,6 @@
-Settings for DOSBox are stored in the dosbox.conf file. Some of the options (such as cycles) can be changed on the fly through batch files, while others (like mouse sensitivity, output method) will only take effect if the dosbox.conf file is edited directly. 
+Settings for DOSBox are stored in the dosbox.conf file. Some of the options (such as cycles) can be changed on the fly through batch files, while others (like mouse sensitivity, output method) will only take effect if the dosbox.conf file is edited directly.
+
+A detailed explanation of all the parameters is available on the [DOSBox wiki](https://www.dosbox.com/wiki/Dosbox.conf).
 
 # Template for the dosbox.config file
 ```
