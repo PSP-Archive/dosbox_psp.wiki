@@ -4,7 +4,9 @@ A full documentation for this input method is [available here](https://web.archi
 
 # Switching inputs
 `L + R + SELECT + DPAD DOWN` = toggle between on-screen keyboard and key mappings
+
 `L + R + START + DPAD DOWN` = analog stick: toggle between mouse and joystick mode
 
 `DPAD LEFT + X` = Numbers and Function Keys
+
 `DPAD UP + X` = Control Keys
