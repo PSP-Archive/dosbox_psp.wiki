@@ -1,12 +1,12 @@
 Settings for DOSBox are stored in the dosbox.conf file. Some of the options (such as cycles) can be changed on the fly through batch files, while others (like mouse sensitivity, output method) will only take effect if the dosbox.conf file is edited directly.
 
-A detailed explanation of all the parameters is available on the [DOSBox wiki](https://www.dosbox.com/wiki/Dosbox.conf).
-
 `memsize` defines the amount of available RAM in megabytes. The PSP 1000 ("fat") is limited to around 12; owners of later models may try higher values (up to around 44).
 
 Setting `core=dynamic` boosts performance for most games, but the additional speed may come at the cost of stability.
 
 The `cycles` settings are the single most important determinant in how well the game will run. Some games will actually play better with lower cycle settings; getting the right one is a trial-and-error process. `cycles=max` isn't the highest possible cycle setting, despite the name; cycles above ca. 7'000 will push the game faster than `max`.
+
+A detailed explanation of all the parameters is available on the [DOSBox wiki](https://www.dosbox.com/wiki/Dosbox.conf).
 
 # Template for the dosbox.config file
 ```
