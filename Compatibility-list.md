@@ -1,31 +1,31 @@
 # A
 |Game |Speed |BAT file|
 |---|---|---|
-|Alone in the Dark 1 |Playable, Moderate Speed |Here|
-|Alone in the Dark 2 |Playable, Moderate Speed |Here|
-|Alone in the Dark 3 |Playable, Moderate Speed |Here|
-|Alien Carnage |Playable, Moderate Speed |Here|
-|Alien Rampage |Playable, Moderate Speed |Here|
-|Aladdin |Playable, Moderate Speed |Here|
+|Alone in the Dark 1 |Playable, Moderate Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AITD1.bat) |
+|Alone in the Dark 2 |Playable, Moderate Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AITD2.bat) |
+|Alone in the Dark 3 |Playable, Moderate Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AITD3.bat) |
+|Alien Carnage |Playable, Moderate Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AlienCarnage.bat) |
+|Alien Rampage |Playable, Moderate Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AlienRampage.bat) |
+|Aladdin |Playable, Moderate Speed | |
 |Arkanoid |Playable, Good Speed ||
-|Amazing Spiderman |Playable, Good Speed |Here|
-|Alley Cat |Playable, Good Speed |Here|
+|Amazing Spiderman |Playable, Good Speed |  |
+|Alley Cat |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/AlleyCat.bat) |
 
 # B
 |Game |Speed |BAT file|
 |---|---|---|
 |Blues Brothers: Jukebox Adventure |Playable, Good Speed |
-|Bio Menace |Playable, Good Speed |Here
+|Bio Menace |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/BM1.bat) |
 |Bubble Dizzy |Playable, Good Speed |
-|Bart's House of Weirdness |Playable, Good Speed |Here
+|Bart's House of Weirdness |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/Bart.bat) |
 |Blades of Steel |Playable, Good Speed |
 |Brutal Sports Football |Playable, Good Speed |
 |Brutal Paws of Fury |Playable, Moderate Speed |
 |Bubble Bobble |Playable, Good Speed |
 |Blood |Freezes at start |
-|Back to the Forest |Playable, Good Speed |Here
-|Bouncing babies |Playable, Good Speed |Here
-|Black Cauldron, The |Playable, Good Speed |Here
+|Back to the Forest |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/BacktotheForest.bat) |
+|Bouncing Babies |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/BouncingBabies.bat) |
+|Black Cauldron, The |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/BlackCauldron.bat) |
 |Betrayal at Krondor |Playable, Good Speed |
 
 # C
@@ -46,7 +46,7 @@
 |Commander Keen 4 |Playable, Good Speed |
 |Commander Keen 5 |Playable, Good Speed |
 |Commander Keen Dreams |Playable, Good Speed |
-|Commander Keen 4 |Playable, Good Speed |
+|Commander Keen 4 |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/Keen4.bat) |
 |Commander Keen Dreams |Playable, Good Speed |
 |CDMan |Playable, Good Speed |
 |Classic Cocentration |Playable, Good Speed |
@@ -150,8 +150,8 @@
 # P
 |Game |Speed |BAT file|
 |---|---|---|
-|Prince of Persia |Playable, Good Speed |
-|Prince of Persia 2 |Playable, Good Speed |
+|Prince of Persia |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/PoP1.bat) |
+|Prince of Persia 2 |Playable, Good Speed | [Here](https://github.com/pierrelouys/dosbox_psp/blob/master/Inputmaps/PoP2.bat) |
 |Police Quest |Playable, Good Speed |
 |Police Quest 2 |Playable, Good Speed |
 |Police Quest 4 |Playable, Good Speed |
