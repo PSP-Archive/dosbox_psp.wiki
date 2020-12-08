@@ -1,4 +1,4 @@
-Creating simple batch files will make launching and playing DOS games on your PSP much easier.
+Creating simple batch files will make launching and playing DOS games on your PSP much easier. Just create a .txt file with any text editor, add the settings your game requires, and rename it to have a `.bat` extension.
 
 # System configuration
 
