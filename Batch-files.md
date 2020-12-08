@@ -1,3 +1,21 @@
+Creating simple batch files will make launching and playing DOS games on your PSP much easier.
+
+# System configuration
+
+The settings below will override the ones included in the `dosbox.conf` file once the batch is launched. 
+
+```
+@cycles=10000
+@core=dynamic
+@frameskip = 2
+@aspect=true
+```
+
+This will run the game at 10'000 cycles using a dynamic core, a frame skip of 2, keeping the game's original aspect ratio.
+Some settings, such as `sensitivity` and `output`, cannot be changed through batch files.
+
+# Sample batch
+
 Example of a batch file to launch the game Alley Cat:
 
 ```
