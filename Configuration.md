@@ -2,6 +2,8 @@ Settings for DOSBox are stored in the dosbox.conf file. Some of the options (suc
 
 A detailed explanation of all the parameters is available on the [DOSBox wiki](https://www.dosbox.com/wiki/Dosbox.conf).
 
+`memsize` defines the amount of available RAM in megabytes. The PSP 1000 ("fat") is limited to around 12; owners of later models may try higher values (up to around 44).
+
 # Template for the dosbox.config file
 ```
 [sdl]
