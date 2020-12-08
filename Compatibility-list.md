@@ -1,3 +1,5 @@
+This page includes an overview of the compatibility of some games with DOSBox PSP and a link to the batch files to map the game inputs to the PSP controls.
+
 # A
 |Game |Speed |BAT file|
 |---|---|---|
