@@ -10,3 +10,4 @@ This wiki seeks to collect all information and resources available about DOSBox 
 * [[Compatibility list]]
 * [[Batch files]]
 * [[IR keyboard support]]
+* [[Launchers]]
