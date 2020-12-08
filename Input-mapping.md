@@ -4,6 +4,8 @@ Syntax:
 
 - `INPUTMAP [PSP INPUT VALUE] [PC INPUT VALUE]` 
 
+The analog stick cannot be mapped, but it can be set to emulate a mouse or a joystick:
+
 - `INPUTMAP analog mouse` : to use the PSP's analog stick as mouse.
 - `INPUTMAP analog joystick` : to use the analog stick as a joystick. Useful for Prince of Persia, for instance.
 
