@@ -4,6 +4,10 @@ A detailed explanation of all the parameters is available on the [DOSBox wiki](h
 
 `memsize` defines the amount of available RAM in megabytes. The PSP 1000 ("fat") is limited to around 12; owners of later models may try higher values (up to around 44).
 
+Setting `core=dynamic` boosts performance for most games. This is recommended as the default launch option in any game batch file, but the additional speed may come at the cost of stability.
+
+The `cycles` settings are the single most important determinant in how well the game will run. Some games will actually play better with lower cycle settings; getting the right one is a trial-and-error process. `cycles=max` isn't the highest possible cycle setting, despite the name; cycles above ca. 7'000 will push the game faster than `max`.
+
 # Template for the dosbox.config file
 ```
 [sdl]
