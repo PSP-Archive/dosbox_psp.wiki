@@ -98,7 +98,7 @@ This page includes an overview of the compatibility of some games with DOSBox PS
 # H
 |Game |Speed |BAT file|
 |---|---|---|
-|Hugho: House of Horror |Playable, Good Speed |
+|Hugho: House of Horrible |Playable, Good Speed |
 |Hugo 2: Whodunnit |Playable, Good Speed |
 |Hugo 3: Jungle Of Doom |Playable, Moderate Speed |
 
@@ -138,6 +138,8 @@ This page includes an overview of the compatibility of some games with DOSBox PS
 |---|---|---|
 |Miner 2049er |Playable, Good Speed |
 |Montezumer's Revenge |Playable, Good Speed |
+|MESS 0.37b13|Doesn't Work|gives Bus data exception.|
+|MAME 0.37b14|Doesn't Work|gives Bus data exception.|
 |Manhunter 1 |Playable, Good Speed |
 |Manhunter 2 |Playable, Good Speed |
 
